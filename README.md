@@ -1,5 +1,8 @@
-sloppy emu
+juicy-emu
 =======================
+
+~sloppy emu~
+Renamed in 2026 since slop = AI and this was hand-written prior to the AI era.
 
 Multiplatform Gameboy Color emulator
 
@@ -7,10 +10,10 @@ DMG: in progress
 CGB: not started
 
 
-dmg-acid2 test passing: 
+dmg-acid2 test passing:
 ![dmg-acid2 test passing image](/screenshots/dmg-acid2.png?raw=true)
 
-Work in progress. Currently debugging emulator opcodes on a computer's CLI. 
+Work in progress. Currently debugging emulator opcodes on a computer's CLI.
 
 # Tests
 ## Blargg's tests
@@ -148,12 +151,12 @@ https://devkitpro.org/
 https://github.com/devkitPro/libgba
 
 # resources
-https://www.cl.cam.ac.uk/~pv273/slides/emulation.pdf  
-http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf  
-http://www.meditronik.com.pl/doc/plus/um0080.pdf  
-https://mgba.io/2015/06/27/cycle-counting-prefetch/  
-https://cturt.github.io/cinoop.html  
-https://github.com/drhelius/Gearboy  
-https://github.com/mattrubin/Gambit  
-https://gb-archive.github.io/salvage/decoding_gbz80_opcodes/Decoding%20Gamboy%20Z80%20Opcodes.html  
-http://www.devrs.com/gba/files/gbadevfaqs.php  
+https://www.cl.cam.ac.uk/~pv273/slides/emulation.pdf
+http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
+http://www.meditronik.com.pl/doc/plus/um0080.pdf
+https://mgba.io/2015/06/27/cycle-counting-prefetch/
+https://cturt.github.io/cinoop.html
+https://github.com/drhelius/Gearboy
+https://github.com/mattrubin/Gambit
+https://gb-archive.github.io/salvage/decoding_gbz80_opcodes/Decoding%20Gamboy%20Z80%20Opcodes.html
+http://www.devrs.com/gba/files/gbadevfaqs.php
